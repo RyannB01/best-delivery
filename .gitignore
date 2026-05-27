@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+*.env
+
+# Data files (scraped data — too large and location-specific for git)
+data/
+backend/data/
+
+# ML model artifacts (generated, not source)
+backend/ml/saved/
+*.pkl
+*.joblib
+
+# Feedback and retrain logs (runtime data)
+backend/feedback_log.jsonl
+backend/retrain_log.jsonl
+
+# Blinkit session (contains personal cookies)
+backend/blinkit_session.json
+
+# Scraped response inspection files
+backend/swiggy_responses.json
+backend/zomato_responses.json
+backend/blinkit_responses.json
+backend/swiggy_direct.json
+backend/zomato_search.json
+backend/swiggy_test.json
+
+# SQLite database (if used)
+backend/db/delivery.db
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Node (if frontend tooling added later)
+node_modules/

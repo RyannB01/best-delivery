@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Delivery App Near You</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Best Delivery App Near You</h1>
+      <p>Find which app is fastest and cheapest in your area right now.</p>
+    </header>
+
+    <div class="search-box">
+      <input type="text" id="areaInput" placeholder="Area name (e.g. Kochi, Indiranagar)" autocomplete="off" />
+      <input type="text" id="pincodeInput" placeholder="Pincode (e.g. 682003)" autocomplete="off" />
+
+      <div class="category-row">
+        <span class="category-label">What are you craving?</span>
+        <div class="category-chips" id="categoryChips">
+          <button class="chip active" data-category="">All</button>
+          <button class="chip" data-category="pizza">Pizza</button>
+          <button class="chip" data-category="burger">Burger</button>
+          <button class="chip" data-category="biryani">Biryani</button>
+          <button class="chip" data-category="chinese">Chinese</button>
+          <button class="chip" data-category="desserts">Desserts</button>
+          <button class="chip" data-category="groceries">Groceries</button>
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button id="searchBtn" onclick="fetchRankings()">Check Now</button>
+        <button id="locationBtn" onclick="useMyLocation()">Use My Location</button>
+      </div>
+    </div>
+
+    <div id="loading" class="hidden">
+      <div class="loading-inner">
+        <div class="spinner"></div>
+        <span id="loadingText">Fetching live rankings...</span>
+      </div>
+    </div>
+
+    <div id="error" class="hidden error-box"></div>
+
+    <div id="results" class="hidden">
+      <h2 id="resultsTitle"></h2>
+      <div id="cards"></div>
+    </div>
+
+    <div id="explainSection" class="hidden">
+      <button class="explain-btn" onclick="toggleExplanation()">Why this ranking?</button>
+      <div id="explainBox" class="hidden explain-box"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
