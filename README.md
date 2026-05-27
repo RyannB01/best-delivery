@@ -245,14 +245,4 @@ python ml/train.py
 
 ---
 
-## Why This Takes 1–2 Weeks
 
-The core challenge is the **data problem**:
-
-1. No public APIs — Swiggy discontinued their public API; Zomato's is B2B only; Blinkit has none.
-2. Anti-bot measures — headless browsers get blocked; session cookies expire; DOM selectors change weekly.
-3. Location specificity — delivery availability varies by pincode, not just city. Getting precise coordinates for every pincode requires external geocoding.
-4. Data quality — delivery times, fees, and offers in listing APIs are often approximate or missing.
-5. Real feedback — the ML model only becomes useful after real users interact with it across multiple cities and time slots.
-
-An AI can write all the code in hours. The data collection, validation, and feedback loop require human time and real-world testing.
